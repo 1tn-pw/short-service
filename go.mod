@@ -9,7 +9,7 @@ require (
 	github.com/keloran/go-healthcheck v1.3.0
 	go.mongodb.org/mongo-driver v1.17.10
 	golang.org/x/net v0.63.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 )
 
 require (
